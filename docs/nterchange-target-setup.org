@@ -4,7 +4,7 @@
 ** Mandate and authority
 Set up a hostname-neutral nterchange Docker Compose host that nf can discover and operate through its existing SSH adapter. Do not add an nf provisioner, cloud-provider integration or generic deployment framework. This prompt is a reusable procedure, not permission to create paid resources, modify an existing host, import data, issue certificates, change DNS or activate code. Obtain a bounded mandate for those actions before executing them. Default to inspection and a concrete proposal when authorization is absent.
 
-Use the logical project at =~/org/work/nonfiction/nterchange/nterchange.org= and the relevant nf/site task records. Keep their checklists current. Do not delegate without Jon's request. Read the current nf repository's =AGENTS.md= and =docs/nterchange.md= before relying on this prompt. Treat historical commands and pins as evidence, not current authority or a guarantee of compatibility.
+Use the logical project at =~/org/projects/nterchange/nterchange.org= and the relevant nf/site task records. Keep their checklists current. Do not delegate without Jon's request. Read the current nf repository's =AGENTS.md= and =docs/nterchange.md= before relying on this prompt. Treat historical commands and pins as evidence, not current authority or a guarantee of compatibility.
 
 ** Inputs to resolve
 - Existing host address, SSH user/key and independently verified host key. If there is no host yet, propose provider, region, OS, size, cost and backup policy, then stop for creation approval. Never reuse the old php85 address as a default for a new target.
